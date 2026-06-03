@@ -1,0 +1,39 @@
+{ pkgs }:
+
+[
+  pkgs.SDL
+  pkgs.bc
+  pkgs.binutils
+  pkgs.bison
+  pkgs.ccache
+  pkgs.curl
+  pkgs.flex
+  pkgs.gcc
+  pkgs.git
+  pkgs.git-lfs
+  pkgs.glibc.dev
+  pkgs.gnumake
+  pkgs.gnupg
+  pkgs.gperf
+  pkgs.imagemagick
+  pkgs.libxml2
+  pkgs.libxslt
+  pkgs.lz4
+  pkgs.lzop
+  pkgs.ncurses
+  pkgs.ncurses.dev
+  pkgs.openssl
+  pkgs.pkg-config
+  pkgs.pkgsi686Linux.ncurses
+  pkgs.pkgsi686Linux.readline
+  pkgs.pkgsi686Linux.zlib
+  pkgs.pngcrush
+  pkgs.readline
+  pkgs.rsync
+  pkgs.schedtool
+  pkgs.squashfsTools
+  pkgs.wxwidgets_3_2
+  pkgs.zip
+  pkgs.zlib
+  pkgs.zlib.dev
+]
