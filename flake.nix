@@ -47,7 +47,7 @@
                             fastfetch --logo android
                             echo
                             echo "Android Rooting and PoGo Spoofing Environment is running!"
-                            cd /mnt/e-Garage/Android/
+                            cd /mnt/e-Garage/Android
                         '';
                     };
 
