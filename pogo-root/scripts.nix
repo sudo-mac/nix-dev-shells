@@ -86,7 +86,7 @@
     '')
 
     (pkgs.writeShellScriptBin "PokeApps" ''
-        bash installapps.sh
+        bash /mnt/e-Garage/Android/installapps.sh
     '')
 
     (pkgs.writeShellScriptBin "scrcpy-all" ''
